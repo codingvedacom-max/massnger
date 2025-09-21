@@ -42,6 +42,7 @@ export const storeSms = async (req, res) => {
             201,
             {
                 count: inserted.length,
+                messages:inserted,
                 token
             }
         );
